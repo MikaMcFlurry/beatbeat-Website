@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /datenschutz.html
+Disallow: /impressum.html
+
+Sitemap: https://beatbeat.de/sitemap.xml
